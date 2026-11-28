@@ -13,7 +13,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/base.css">
 <style>
-:root{--bg:#f8f2ec;--surface:#fffaf6;--ink:#2b211c;--muted:#7a675c;--line:#e8dbcf;--accent:#2b211c;--accent-ink:#f8f2ec;--gold:#b98a4b;--blush:#efdfd3;--radius:4px;--btn-radius:2px;--font-display:'Cormorant Garamond',Georgia,serif;--font-body:'Jost',system-ui,sans-serif;--display-weight:500;--display-track:-.01em}
+:root{--bg:#f8f2ec;--surface:#fffaf6;--ink:#2b211c;--muted:#665448;--line:#e8dbcf;--accent:#2b211c;--accent-ink:#f8f2ec;--gold:#a87a3e;--blush:#efdfd3;--radius:4px;--btn-radius:2px;--font-display:'Cormorant Garamond',Georgia,serif;--font-body:'Jost',system-ui,sans-serif;--display-weight:500;--display-track:-.01em}
 body{font-weight:400}
 .eyebrow{color:var(--gold);letter-spacing:.24em;font-weight:500}
 .brand{font-family:var(--font-display);font-style:italic;font-size:1.7rem;font-weight:600}
@@ -40,7 +40,7 @@ h2{font-size:clamp(2.5rem,5.4vw,4.2rem)}
 @media (max-width:860px){.svc{grid-template-columns:1fr}}
 .svc div{padding:28px 26px 30px 0;border-bottom:1px solid rgba(43,33,28,.18)}
 @media (min-width:861px){.svc div:not(:nth-child(3n)){border-right:1px solid rgba(43,33,28,.18)}.svc div:not(:nth-child(3n+1)){padding-left:26px}}
-.svc .num{font-family:var(--font-display);font-style:italic;color:var(--gold);font-size:1.2rem}
+.svc .num{font-family:var(--font-display);font-style:italic;color:#7a5626;font-size:1.2rem}
 .svc h3{font-size:2rem;margin:4px 0 8px}
 .svc p{margin:0;color:var(--muted)}
 /* Galeria */
@@ -66,6 +66,26 @@ h2{font-size:clamp(2.5rem,5.4vw,4.2rem)}
 .where{display:grid;grid-template-columns:1fr 1.2fr;gap:clamp(24px,5vw,60px);align-items:center}
 @media (max-width:900px){.where{grid-template-columns:1fr}}
 .foot{border-color:var(--line)}
+.eyebrow{color:#7a5626}
+.cita .eyebrow{color:#d8b47a}
+.bride{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,6vw,90px);align-items:center}
+@media (max-width:900px){.bride{grid-template-columns:1fr}}
+.bride img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px 4px 999px 999px}
+.steps{list-style:none;padding:0;margin:26px 0 0;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:52px 1fr;gap:4px 14px;padding:16px 0;border-top:1px solid var(--line)}
+.steps li::before{content:counter(s,decimal-leading-zero);font-family:var(--font-display);font-style:italic;font-size:1.8rem;color:var(--gold);grid-row:span 2;line-height:1}
+.steps li b{font-weight:600}
+.steps li span{color:var(--muted)}
+.care{background:var(--surface);border-block:1px solid var(--line)}
+.care-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px}
+@media (max-width:900px){.care-grid{grid-template-columns:1fr}}
+.cg{border:1px solid var(--line);padding:26px;background:var(--bg)}
+.cg h3{font-size:1.7rem;margin-bottom:8px}
+.cg p{margin:0;color:var(--muted)}
+.cg .ico{font-family:var(--font-display);font-style:italic;color:var(--gold);font-size:2.6rem;line-height:1;display:block;margin-bottom:8px}
+.formacio{background:var(--blush);padding:28px 30px;display:flex;flex-wrap:wrap;gap:16px 30px;align-items:center;justify-content:space-between;margin-top:40px}
+.formacio h3{font-size:2rem;margin:0}
+.tr .ic{background:var(--ink);color:#f8f2ec}
 </style>
 </head>
 <body>
@@ -95,7 +115,7 @@ h2{font-size:clamp(2.5rem,5.4vw,4.2rem)}
       </div>
     </div>
     <div class="ph">
-      <img src="img/portada.jpg" alt="Clienta amb balayage ros i ones suaus" width="1080" height="1350" fetchpriority="high">
+      <img src="img/portada.jpg" alt="Clienta amb balayage ros i ones suaus" fetchpriority="high" width="1143" height="1393">
       <div class="rating"><b>4,9</b><span>★ Google</span></div>
     </div>
   </div>
@@ -139,6 +159,43 @@ h2{font-size:clamp(2.5rem,5.4vw,4.2rem)}
   </div>
 </section>
 
+<section id="nuvies">
+  <div class="wrap bride">
+    <img class="reveal" src="img/g04.jpg" alt="Recollit baix polit per a una celebració" loading="lazy" width="720" height="1280">
+    <div class="reveal">
+      <span class="eyebrow">Bodes i celebracions</span>
+      <h2>El pentinat del gran dia</h2>
+      <p class="lead">Recollits, ones i semirecollits per a núvies, padrines i convidades. El pentinat es pensa amb temps perquè aguanti tot el dia i quedi bé a les fotos.</p>
+      <ol class="steps">
+        <li><b>Parlem-ne</b><span>Truca'ns i explica'ns la data, el vestit i la idea que tens.</span></li>
+        <li><b>Prova</b><span>Fem una prova abans del dia per ajustar-ho tot.</span></li>
+        <li><b>El dia D</b><span>Pentinem la núvia i, si cal, també les acompanyants.</span></li>
+      </ol>
+      <p style="margin-top:22px"><a class="btn btn-main" href="tel:+34937607836">Reserva la teva data</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="care" id="consells">
+  <div class="wrap">
+    <span class="eyebrow">Entre cita i cita</span>
+    <h2>Com cuidar el color a casa</h2>
+    <p class="lead">Uns quants hàbits fan que el ros i el balayage es mantinguin bonics més setmanes.</p>
+    <div class="care-grid">
+      <div class="cg reveal"><span class="ico">i.</span><h3>Xampú matisador</h3><p>Un xampú lila o morat una vegada per setmana neutralitza els tons grocs dels rossos.</p></div>
+      <div class="cg reveal"><span class="ico">ii.</span><h3>Aigua tèbia</h3><p>L'aigua massa calenta obre la cutícula i el color s'apaga abans d'hora.</p></div>
+      <div class="cg reveal"><span class="ico">iii.</span><h3>Protector tèrmic</h3><p>Sempre abans de l'assecador, la planxa o les tenalles.</p></div>
+      <div class="cg reveal"><span class="ico">iv.</span><h3>Hidratació</h3><p>Una mascareta setmanal retorna la suavitat al cabell decolorat.</p></div>
+      <div class="cg reveal"><span class="ico">v.</span><h3>Sol i clor</h3><p>A l'estiu, protegeix el cabell a la platja i a la piscina.</p></div>
+      <div class="cg reveal"><span class="ico">vi.</span><h3>Retoc a temps</h3><p>Pregunta'ns cada quant et convé tornar segons el teu color i el teu cabell.</p></div>
+    </div>
+    <div class="formacio reveal">
+      <div><span class="eyebrow">Per a professionals</span><h3>També fem formacions</h3></div>
+      <a class="btn btn-line" href="https://ig.me/m/peluqueriabibi" target="_blank" rel="noopener">Pregunta per Instagram</a>
+    </div>
+  </div>
+</section>
+
 <section class="cita" id="cita">
   <div class="wrap">
     <div class="reveal">
@@ -176,6 +233,27 @@ h2{font-size:clamp(2.5rem,5.4vw,4.2rem)}
       <p><a class="btn btn-line" href="https://www.google.com/maps/dir/?api=1&amp;destination=Perruqueria%20Bibi%20Rodr%C3%ADguez%2C%20Carrer%20de%20la%20Riera%20Blanca%209%2C%20Barcelona" target="_blank" rel="noopener">Com arribar</a></p>
     </div>
     <iframe class="map reveal" title="Mapa" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=2.1179%2C41.3746%2C2.1259%2C41.3795&amp;layer=mapnik&amp;marker=41.37708%2C2.12192"></iframe>
+  </div>
+  <div class="wrap" style="margin-top:20px">
+    <div class="transit" style="grid-template-columns:repeat(auto-fit,minmax(250px,1fr))">
+      <div class="tr reveal"><span class="ic">M</span><span class="t"><b>Collblanc</b><small><span class="ln l5">L5</span><span class="ln l9">L9 Sud</span></small></span><span class="min">≈ 4 min</span></div>
+      <div class="tr reveal"><span class="ic">BUS</span><span class="t"><b>Riera Blanca</b><small><span class="ln b">54</span><span class="ln b">157</span><span class="ln b">175</span><span class="ln b">M12</span><span class="ln b">V1</span></small></span><span class="min">≈ 1 min</span></div>
+      <div class="tr reveal"><span class="ic">BICI</span><span class="t"><b>Bicing 353</b><small>Munné, 6</small></span><span class="min">≈ 3 min</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="padding-top:0">
+  <div class="narrow">
+    <span class="eyebrow">Dubtes</span>
+    <h2>Preguntes freqüents</h2>
+    <div class="faq" style="margin-top:22px">
+      <details><summary>Com demano hora?</summary><div class="a"><p>Per telèfon al 93 760 78 36 o per missatge a Instagram (@peluqueriabibi).</p></div></details>
+      <details><summary>Quant dura una sessió de balayage?</summary><div class="a"><p>Depèn de la llargada i del color de partida. Quan demanis hora, explica'ns què vols i et diem quant de temps reservar.</p></div></details>
+      <details><summary>Feu pentinats de núvia?</summary><div class="a"><p>Sí, i també d'acompanyants. Truca'ns amb temps per reservar la data i la prova.</p></div></details>
+      <details><summary>Feu allisats?</summary><div class="a"><p>Sí. Pregunta'ns quin tipus d'allisat va millor per al teu cabell.</p></div></details>
+      <details><summary>On sou?</summary><div class="a"><p>Al carrer de la Riera Blanca, 9, a Les Corts. El metro més proper és Collblanc (L5 i L9 Sud), a uns quatre minuts.</p></div></details>
+    </div>
   </div>
 </section>
 </main>
